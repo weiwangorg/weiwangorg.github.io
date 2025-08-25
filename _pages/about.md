@@ -19,7 +19,7 @@ redirect_from:
 
 I am an associate professor at Nankai University. Before that, I was a postdoc research fellow with Department of Computer Science and Technology, Tsinghua University from 2023 to 2025. I received the PhD degree at Tsinghua University in 2022, and received the bachelor degree at Yanshan University, in 2016.
 
-My research interests include artificial intelligence, natural language processing, and large-scale model evaluation. Recent work focuses on the application of large models in education, data analysis, and game intelligence agents.
+My research interests include artificial intelligence, natural language processing, and LLM evaluation. Recent work focuses on the application of LLM in education, data analysis, and game intelligence agents.
 
 
 <!-- # 🔥 News
