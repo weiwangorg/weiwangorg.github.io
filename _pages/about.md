@@ -28,13 +28,13 @@ My research interests include artificial intelligence, natural language processi
 
 # 📝 Publications 
 
-- Wei Wang, Fuqing Bie, Junzhe Chen, Dan Zhang, Shiyu Huang, Evgeny Kharlamov, Jie Tang. Can Large Language Models Master Complex Card Games? NeurIPS 2025.
-- Liang Lin, Siyuan Chai, Jiahao Wu, Hongbing Hu\*, Xiaotao Gu, Hao Hu, Fan Zhang, Wei Wang\*, Dan Zhang\*. IntelliCockpitBench: A Comprehensive Benchmark to Evaluate VLMs for Intelligent Cockpit. ACL Findings 2025.
-- Chen Xu, Tian Lan, Yu Ji, Changlong Yu, Wei Wang, Jun Gao, Qunxi Dong, Kun Qian, Piji Li, Wei Bi, Bin Hu. DECIDER: A Dual-System Rule-Controllable Decoding Framework for Language Generation. TKDE 2025.
-- Jun Gao, Wei Wang, Changlong Yu, Huan Zhao, Wilfred Ng, Ruifeng Xu. Improving Event Representation via Simultaneous Weakly Supervised Contrastive Learning and Clustering. ACL 2022.
-- Chen Xu, Piji Li, Wei Wang, Haoran Yang, Siyun Wang, Chuangbai Xiao. COSPLAY: Concept Set Guided Personalized Dialogue Generation Across Both Party Personas. SIGIR 2022.
-- Wei Wang, Piji Li, Hai-Tao Zheng. Generating Diversified Comments via Reader-Aware Topic Modeling and Saliency Detection. AAAI 2021.
-- Wei Wang, Piji Li, Hai-Tao Zheng. Consistency and Coherency Enhanced Story Generation. ECIR 2021.
+- **Wei Wang**, Fuqing Bie, Junzhe Chen, Dan Zhang, Shiyu Huang, Evgeny Kharlamov, Jie Tang. Can Large Language Models Master Complex Card Games? NeurIPS 2025.
+- Liang Lin, Siyuan Chai, Jiahao Wu, Hongbing Hu\*, Xiaotao Gu, Hao Hu, Fan Zhang, **Wei Wang**\*, Dan Zhang\*. IntelliCockpitBench: A Comprehensive Benchmark to Evaluate VLMs for Intelligent Cockpit. ACL Findings 2025.
+- Chen Xu, Tian Lan, Yu Ji, Changlong Yu, **Wei Wang**, Jun Gao, Qunxi Dong, Kun Qian, Piji Li, Wei Bi, Bin Hu. DECIDER: A Dual-System Rule-Controllable Decoding Framework for Language Generation. TKDE 2025.
+- Jun Gao, **Wei Wang**, Changlong Yu, Huan Zhao, Wilfred Ng, Ruifeng Xu. Improving Event Representation via Simultaneous Weakly Supervised Contrastive Learning and Clustering. ACL 2022.
+- Chen Xu, Piji Li, **Wei Wang**, Haoran Yang, Siyun Wang, Chuangbai Xiao. COSPLAY: Concept Set Guided Personalized Dialogue Generation Across Both Party Personas. SIGIR 2022.
+- **Wei Wang**, Piji Li, Hai-Tao Zheng. Generating Diversified Comments via Reader-Aware Topic Modeling and Saliency Detection. AAAI 2021.
+- **Wei Wang**, Piji Li, Hai-Tao Zheng. Consistency and Coherency Enhanced Story Generation. ECIR 2021.
 
 <!-- # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
