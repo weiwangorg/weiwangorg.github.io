@@ -19,7 +19,7 @@ redirect_from:
 
 I am an associate professor at Nankai University. Before that, I was a postdoc research fellow with Department of Computer Science and Technology, Tsinghua University from 2023 to 2025. I received the PhD degree at Tsinghua University in 2022, and received the bachelor degree at Yanshan University, in 2016.
 
-My research interests include artificial intelligence, natural language processing, and LLM evaluation. Recent work focuses on the application of LLM in education, data analysis, and game intelligence agents.
+My research interests include artificial intelligence, natural language processing, and LLM evaluation. Recent work focuses on the application of LLM in education, data analysis, and game intelligence.
 
 
 <!-- # 🔥 News
@@ -28,12 +28,13 @@ My research interests include artificial intelligence, natural language processi
 
 # 📝 Publications 
 
-- L Lin, S Cai, J Wu, H Hu\*, X Gu, H Hu, F Zhang, W Wang\*, D Zhang\*. IntelliCockpitBench: A Comprehensive Benchmark to Evaluate VLMs for Intelligent Cockpit. ACL Findings 2025.
-- C Xu, T Lan, C Yu, W Wang, J Gao, Y Ji, Q Dong, K Qian, P Li, W Bi, and B Hu. DECIDER: A Dual-System Rule-Controllable Decoding Framework for Language Generation. TKDE 2025.
-- J Gao, W Wang, C Yu, H Zhao, W Ng, R Xu. Improving Event Representation via Simultaneous Weakly Supervised Contrastive Learning and Clustering. ACL 2022.
-- C Xu, P Li, W Wang, H Yang, S Wang, C Xiao. COSPLAY: Concept Set Guided Personalized Dialogue Generation Across Both Party Personas. SIGIR 2022.
-- W Wang, P Li, HT Zheng. Generating Diversified Comments via Reader-Aware Topic Modeling and Saliency Detection. AAAI 2021.
-- W Wang, P Li, HT Zheng. Consistency and Coherency Enhanced Story Generation. ECIR 2021.
+- Wei Wang, Fuqing Bie, Junzhe Chen, Dan Zhang, Shiyu Huang, Evgeny Kharlamov, Jie Tang. Can Large Language Models Master Complex Card Games? NeurIPS 2025.
+- Liang Lin, Siyuan Chai, Jiahao Wu, Hongbing Hu\*, Xiaotao Gu, Hao Hu, Fan Zhang, Wei Wang\*, Dan Zhang\*. IntelliCockpitBench: A Comprehensive Benchmark to Evaluate VLMs for Intelligent Cockpit. ACL Findings 2025.
+- Chen Xu, Tian Lan, Yu Ji, Changlong Yu, Wei Wang, Jun Gao, Qunxi Dong, Kun Qian, Piji Li, Wei Bi, Bin Hu. DECIDER: A Dual-System Rule-Controllable Decoding Framework for Language Generation. TKDE 2025.
+- Jun Gao, Wei Wang, Changlong Yu, Huan Zhao, Wilfred Ng, Ruifeng Xu. Improving Event Representation via Simultaneous Weakly Supervised Contrastive Learning and Clustering. ACL 2022.
+- Chen Xu, Piji Li, Wei Wang, Haoran Yang, Siyun Wang, Chuangbai Xiao. COSPLAY: Concept Set Guided Personalized Dialogue Generation Across Both Party Personas. SIGIR 2022.
+- Wei Wang, Piji Li, Hai-Tao Zheng. Generating Diversified Comments via Reader-Aware Topic Modeling and Saliency Detection. AAAI 2021.
+- Wei Wang, Piji Li, Hai-Tao Zheng. Consistency and Coherency Enhanced Story Generation. ECIR 2021.
 
 <!-- # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
