@@ -28,7 +28,7 @@ My research interests include artificial intelligence, natural language processi
 
 # 📝 Publications 
 
-- L Lin, S Cai, J Wu, H Hu*, X Gu, H Hu, F Zhang, W Wang*, D Zhang*. IntelliCockpitBench: A Comprehensive Benchmark to Evaluate VLMs for Intelligent Cockpit. ACL Findings 2025.
+- L Lin, S Cai, J Wu, H Hu\*, X Gu, H Hu, F Zhang, W Wang\*, D Zhang\*. IntelliCockpitBench: A Comprehensive Benchmark to Evaluate VLMs for Intelligent Cockpit. ACL Findings 2025.
 - C Xu, T Lan, C Yu, W Wang, J Gao, Y Ji, Q Dong, K Qian, P Li, W Bi, and B Hu. DECIDER: A Dual-System Rule-Controllable Decoding Framework for Language Generation. TKDE 2025.
 - J Gao, W Wang, C Yu, H Zhao, W Ng, R Xu. Improving Event Representation via Simultaneous Weakly Supervised Contrastive Learning and Clustering. ACL 2022.
 - C Xu, P Li, W Wang, H Yang, S Wang, C Xiao. COSPLAY: Concept Set Guided Personalized Dialogue Generation Across Both Party Personas. SIGIR 2022.
