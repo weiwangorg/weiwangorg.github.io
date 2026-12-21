@@ -29,12 +29,12 @@ My research interests include artificial intelligence, natural language processi
 # 📝 Publications 
 
 <!-- 20261221 update-->
-- Jian Zhong, Zeyu Liu, Pingchuan Cao, Rongduo Han, Shunye Tang, Guohuan Xie, Mingyuan Qin, Ran Ji, Xiao Liang, **Wei Wang**\*, Haining Zhang\*. PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents. NeurIPS 2026.
-- Zeyu Liu, Jian Zhong, Rongduo Han, Ziyang Wu, Shunye Tang, Chenghao He, Yaxuan Yang, Yihang Qiu, Ailing Wang, Xiao Liang, Guohuan Xie, Xiaokang Xue, Gongchen Li, Haining Zhang\*, **Wei Wang**\*. EvalMem: An Operation-Level Diagnostic Framework for Long-Term Memory Systems. EMNLP Findings 2026.
 - Haotian Gu, Hao Liu, Ma Jiaying, Jingjun Wang, Hanqing Zhang, Haolong Xiang, **Wei Wang**\*, Wenwen Gong\*. TabDivER: A Diversity-Enhanced Retrieval Framework for Tabular Foundation Models. KDD 2027.
 - Jian Zhong, Meiping Wang, Zeyu Liu, Rongduo Han, Shunye Tang, Pingchuan Cao, Guohuan Xie, Houlin Wei, Ziyang Wu, Tianyu Lin, Xudong Li, Huihui Yuan, lvjianhong, **Wei Wang**\*, Haining Zhang\*. TutorForge: Learning to Assist, Not to Tell—A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma. AAAI 2027.
 - Rongduo Han, Chenghao He, Zhengkun Shi, Jian Zhong, Meiping Wang, Shunye Tang, Haining Zhang, **Wei Wang**\*. Auditing Label-Free Self-Preference Optimization: How Acceptance Loops Select Proxy-Favored, True-Degrading Edits. AAAI 2027.
 - Shunye Tang, Jian Zhong, Xiaofeng Shi, Zeyu Liu, Meiping Wang, Rongduo Han, Houlin Wei, Tianyu Lin, Muyu Zou, Fanghao Lou, Qian Kou, **Wei Wang**\*, Haining Zhang\*. Self-Improvement Needs Attribution: Dependency-Aware Causal Memory for Long-Horizon Mobile GUI Agents. ICLR 2027.
+- Jian Zhong, Zeyu Liu, Pingchuan Cao, Rongduo Han, Shunye Tang, Guohuan Xie, Mingyuan Qin, Ran Ji, Xiao Liang, **Wei Wang**\*, Haining Zhang\*. PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents. NeurIPS 2026.
+- Zeyu Liu, Jian Zhong, Rongduo Han, Ziyang Wu, Shunye Tang, Chenghao He, Yaxuan Yang, Yihang Qiu, Ailing Wang, Xiao Liang, Guohuan Xie, Xiaokang Xue, Gongchen Li, Haining Zhang\*, **Wei Wang**\*. EvalMem: An Operation-Level Diagnostic Framework for Long-Term Memory Systems. EMNLP Findings 2026.
 
 <!-- old-->
 - **Wei Wang**, Fuqing Bie, Junzhe Chen, Dan Zhang, Shiyu Huang, Evgeny Kharlamov, Jie Tang. Can Large Language Models Master Complex Card Games? NeurIPS 2025.
