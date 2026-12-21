@@ -28,6 +28,15 @@ My research interests include artificial intelligence, natural language processi
 
 # 📝 Publications 
 
+<!-- 20261221 update-->
+- Jian Zhong, Zeyu Liu, Pingchuan Cao, Rongduo Han, Shunye Tang, Guohuan Xie, Mingyuan Qin, Ran Ji, Xiao Liang, **Wei Wang**\*, Haining Zhang\*. PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents. NeurIPS 2026.
+- Zeyu Liu, Jian Zhong, Rongduo Han, Ziyang Wu, Shunye Tang, Chenghao He, Yaxuan Yang, Yihang Qiu, Ailing Wang, Xiao Liang, Guohuan Xie, Xiaokang Xue, Gongchen Li, Haining Zhang\*, **Wei Wang**\*. EvalMem: An Operation-Level Diagnostic Framework for Long-Term Memory Systems. EMNLP Findings 2026.
+- Haotian Gu, Hao Liu, Ma Jiaying, Jingjun Wang, Hanqing Zhang, Haolong Xiang, **Wei Wang**\*, Wenwen Gong\*. TabDivER: A Diversity-Enhanced Retrieval Framework for Tabular Foundation Models. KDD 2027.
+- Jian Zhong, Meiping Wang, Zeyu Liu, Rongduo Han, Shunye Tang, Pingchuan Cao, Guohuan Xie, Houlin Wei, Ziyang Wu, Tianyu Lin, Xudong Li, Huihui Yuan, lvjianhong, **Wei Wang**\*, Haining Zhang\*. TutorForge: Learning to Assist, Not to Tell—A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma. AAAI 2027.
+- Rongduo Han, Chenghao He, Zhengkun Shi, Jian Zhong, Meiping Wang, Shunye Tang, Haining Zhang, **Wei Wang**\*. Auditing Label-Free Self-Preference Optimization: How Acceptance Loops Select Proxy-Favored, True-Degrading Edits. AAAI 2027.
+- Shunye Tang, Jian Zhong, Xiaofeng Shi, Zeyu Liu, Meiping Wang, Rongduo Han, Houlin Wei, Tianyu Lin, Muyu Zou, Fanghao Lou, Qian Kou, **Wei Wang**\*, Haining Zhang\*. Self-Improvement Needs Attribution: Dependency-Aware Causal Memory for Long-Horizon Mobile GUI Agents. ICLR 2027.
+
+<!-- old-->
 - **Wei Wang**, Fuqing Bie, Junzhe Chen, Dan Zhang, Shiyu Huang, Evgeny Kharlamov, Jie Tang. Can Large Language Models Master Complex Card Games? NeurIPS 2025.
 - Liang Lin, Siyuan Chai, Jiahao Wu, Hongbing Hu\*, Xiaotao Gu, Hao Hu, Fan Zhang, **Wei Wang**\*, Dan Zhang\*. IntelliCockpitBench: A Comprehensive Benchmark to Evaluate VLMs for Intelligent Cockpit. ACL Findings 2025.
 - Chen Xu, Tian Lan, Yu Ji, Changlong Yu, **Wei Wang**, Jun Gao, Qunxi Dong, Kun Qian, Piji Li, Wei Bi, Bin Hu. DECIDER: A Dual-System Rule-Controllable Decoding Framework for Language Generation. TKDE 2025.
