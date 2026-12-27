@@ -59,3 +59,9 @@ My research interests include artificial intelligence, natural language processi
 
 # 💻 Internships
 - *2019.05 - 2020.02*, [Lorem](https://github.com/), China. -->
+
+# Students
+
+We welcome students interested in large language model agents, especially their applications in data analysis, education, on-device agents and related fields. We highly value a strong sense of responsibility and self-motivation in candidates. To prioritize applicants with genuine interest rather than mass spamming applications, we will give priority to those who put `$260815` at the beginning of the email subject.
+
+我们欢迎对大模型智能体，特别是大模型在数据分析、教育、端侧智能体等领域感兴趣的同学加入。我们非常看重同学做事的责任心与自我驱动能力。为优先接收意向明确、并非批量海投的申请，我们将优先考虑在申请邮件标题前面添加字符 `$260815` 的同学（例如：`$260815-博士研究生申请-张三-xxx大学`）。
